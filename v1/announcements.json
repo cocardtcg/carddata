@@ -1,28 +1,28 @@
 [
   {
-    "id": "newbie-workshop-1114",
+    "id": "newbie-workshop-270109",
     "title": "뉴비 강습회\n명탐정 코난 TCG 무료 강습회",
-    "description": "하비게임몰 종로점 · 2026.11.14(토)",
-    "imageUrl": "https://cocardtcg.github.io/carddata/v1/announcements/workshop-full.jpg",
-    "link": "https://docs.google.com/forms/d/e/1FAIpQLSdPABBHN5vCe9Fwtj_k7BHebGShPhgB1qnnIb4vu5tbuOXt0Q/viewform",
+    "description": "하비게임몰 종로점 · 2027.1.9(토) 오후 1시 / 3시",
+    "imageUrl": "https://cocardtcg.github.io/carddata/v1/announcements/workshop-2701.jpg",
+    "link": "https://docs.google.com/forms/d/e/1FAIpQLSd0kSpbMNWdVGr0SAcOM2klj-5ZmkfxdjlK6n2S2v-SOLy5qw/viewform",
     "linkLabel": "신청하기",
-    "linkEndDate": "2026-10-30",
+    "linkEndDate": "2027-01-01",
     "linkClosedLabel": "현장 접수",
     "linkClosedStyle": "info",
     "imageBg": "#070a0c",
-    "endDate": "2026-11-14"
+    "endDate": "2027-01-09"
   },
   {
-    "id": "genesis-cup-26",
-    "title": "GENESIS CUP 26\n뉴비 대상 비공식 대회",
-    "description": "하비게임몰 종로점 · 2026.11.14(토)",
-    "imageUrl": "https://cocardtcg.github.io/carddata/v1/announcements/genesis.png",
-    "link": "https://tonamel.com/competition/lX2yF?tournament_id=dG91cm5hbWVudC8xNTU5NDg4NTMxMTMzNDcyNzcz",
+    "id": "detective-origins-27",
+    "title": "DETECTIVE ORIGINS 27\n탐정 오리진 2027 비공식 대회",
+    "description": "하비게임몰 종로점 · 2027.1.10(일) 오후 3시",
+    "imageUrl": "https://cocardtcg.github.io/carddata/v1/announcements/origins-27.jpg",
+    "link": "https://tonamel.com/competition/NLUOs",
     "linkLabel": "신청하기",
-    "linkEndDate": "2026-10-30",
+    "linkEndDate": "2027-01-09",
     "linkClosedLabel": "신청 마감",
     "linkClosedStyle": "closed",
     "imageBg": "#070a0c",
-    "endDate": "2026-11-14"
+    "endDate": "2027-01-10"
   }
 ]
