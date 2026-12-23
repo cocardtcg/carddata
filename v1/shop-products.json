@@ -1,0 +1,61 @@
+{
+  "updatedAt": "2026-12-15",
+  "groups": [
+    {
+      "id": "conan",
+      "title": "코난 카드 구매",
+      "emoji": "🔍",
+      "defaultOpen": true,
+      "products": [
+        {
+          "id": "ct-exp01",
+          "name": "EX-01 PREMIUM MYSTERY BEST BOX",
+          "subtitle": "코난 TCG 첫 EX팩",
+          "status": "preorder",
+          "releaseDate": "2027-01-30",
+          "asin": "B0HSTFPWDV",
+          "image": null,
+          "visible": true,
+          "options": [
+            { "label": "구매하기", "shipping": "direct", "sellerId": null }
+          ]
+        },
+        {
+          "id": "ct-p11",
+          "name": "11탄 「Show Time!」 BOX",
+          "subtitle": "CT-P11",
+          "status": "available",
+          "releaseDate": null,
+          "asin": "B0HGD893N5",
+          "image": null,
+          "visible": true,
+          "options": [
+            { "label": "구매하기", "shipping": "direct", "sellerId": null }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other-tcg",
+      "title": "다른 TCG",
+      "emoji": "🎴",
+      "defaultOpen": false,
+      "products": [
+        {
+          "id": "ua-heroaca-ncs",
+          "name": "히로아카 유니온 아레나 뉴 카드 셀렉션",
+          "subtitle": "",
+          "status": "available",
+          "releaseDate": null,
+          "asin": "B0HFQWQRBX",
+          "image": null,
+          "visible": true,
+          "options": [
+            { "label": "직배송 · 배송비 추가", "shipping": "direct", "sellerId": "APW55K85MSLH" },
+            { "label": "배대지 필요 · 저렴", "shipping": "forwarder", "sellerId": "AR9R6FAG8QYST" }
+          ]
+        }
+      ]
+    }
+  ]
+}

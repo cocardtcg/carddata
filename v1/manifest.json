@@ -1,7 +1,8 @@
 {
-  "version": "2026-12-13-02",
+  "version": "2026-12-24-01",
   "files": {
-    "announcements.json": "b15e8f7c",
+    "announcements.json": "a0e1308d",
+    "announcements/beomgye-workshop-261225.jpg": "ea674aea",
     "announcements/genesis.png": "1d681373",
     "announcements/nexthint.png": "d081dc45",
     "announcements/origins-27.jpg": "4df138b3",
@@ -32,10 +33,12 @@
     "cards/PR.json": "1622494e",
     "cards/SP1.json": "ec6af1c7",
     "cards/SP2.json": "d327ab53",
+    "config.json": "b7d1588f",
     "latestNewCards.json": "2f37defb",
     "nameTable.json": "a33daf13",
     "prOrigin.json": "b12c30ea",
     "sets.json": "c606c506",
+    "shop-products.json": "6437cd72",
     "traitTable.json": "39ef9a56",
     "translations/CT-D01.json": "1acec9b9",
     "translations/CT-D02.json": "a4006f7d",
