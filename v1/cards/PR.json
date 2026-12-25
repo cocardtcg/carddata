@@ -9921,5 +9921,153 @@
     ],
     "ap": 1000,
     "lp": 1
+  },
+  {
+    "id": "PR358",
+    "setId": "PR",
+    "name": {
+      "ja": "松田陣平"
+    },
+    "cardType": "character",
+    "colors": [
+      "yellow"
+    ],
+    "rarity": "PR",
+    "cost": 4,
+    "abilities": [
+      {
+        "type": "basic",
+        "textJa": "【疾風】カードを1枚引く。（自分の現場にこのターンで1番に登場したときに発動する）\r 【登場時】自分のデッキのカードを上から4枚見る。その中から【疾風】を持つキャラを1枚まで公開して手札に加え、残りを好きな順番でデッキの下に移す。カードを手札に加えた場合、手札を1枚リムーブする。"
+      }
+    ],
+    "imageId": "1a29c24b48640",
+    "restrictedCount": 3,
+    "sameId": "1014",
+    "traitsJa": [
+      "警察",
+      "警視庁"
+    ],
+    "ap": 3000,
+    "lp": 1
+  },
+  {
+    "id": "PR359",
+    "setId": "PR",
+    "name": {
+      "ja": "江戸川コナン"
+    },
+    "cardType": "partner",
+    "colors": [
+      "blue"
+    ],
+    "rarity": "PR",
+    "cost": 0,
+    "abilities": [
+      {
+        "type": "basic",
+        "textJa": "【解決編】【事件解決】【スリープ】：自分の証拠が事件レベルの数以上ある場合、ゲームに勝利する。\r 【アシスト】【スリープ】：FILEエリアに移動する。自分のFILEエリアにカードが7枚以上ある場合、事件を解決編にする。"
+      }
+    ],
+    "imageId": "1a29c283dba81",
+    "restrictedCount": 3,
+    "sameId": "P001",
+    "lp": 1
+  },
+  {
+    "id": "PR360",
+    "setId": "PR",
+    "name": {
+      "ja": "灰原哀"
+    },
+    "cardType": "character",
+    "colors": [
+      "blue"
+    ],
+    "rarity": "PR",
+    "cost": 2,
+    "abilities": [
+      {
+        "type": "basic",
+        "textJa": "【相手ターン中】【現場リムーブ時】自分のデッキのカードを上から1枚見る。それをリムーブエリアに移してもよい。（移さなかった場合、元に戻す）"
+      },
+      {
+        "type": "keyword",
+        "keyword": "カットイン",
+        "keywordKo": "컷인",
+        "textJa": "【カットイン】【自分ターン中】AP＋2000"
+      }
+    ],
+    "imageId": "1a2962e258d1a4",
+    "restrictedCount": 3,
+    "sameId": "1268",
+    "traitsJa": [
+      "少年探偵団",
+      "科学者"
+    ],
+    "ap": 1000,
+    "lp": 1
+  },
+  {
+    "id": "PR361",
+    "setId": "PR",
+    "name": {
+      "ja": "萩原千速"
+    },
+    "cardType": "character",
+    "colors": [
+      "yellow"
+    ],
+    "rarity": "PR",
+    "cost": 2,
+    "abilities": [
+      {
+        "type": "basic",
+        "textJa": "【疾風】自分のデッキのカードを上から2枚リムーブしてもよい。（自分の現場にこのターンで1番に登場したときに発動する）"
+      },
+      {
+        "type": "keyword",
+        "keyword": "カットイン",
+        "keywordKo": "컷인",
+        "textJa": "【カットイン】【自分ターン中】〚特徴［神奈川県警］〛のキャラに【カットイン】する場合、AP＋3000"
+      }
+    ],
+    "imageId": "1a29632a32e12a",
+    "restrictedCount": 3,
+    "sameId": "1269",
+    "traitsJa": [
+      "警察",
+      "神奈川県警"
+    ],
+    "ap": 1000,
+    "lp": 1
+  },
+  {
+    "id": "PR362",
+    "setId": "PR",
+    "name": {
+      "ja": "シェリー"
+    },
+    "cardType": "character",
+    "colors": [
+      "black"
+    ],
+    "rarity": "PR",
+    "cost": 2,
+    "abilities": [
+      {
+        "type": "keyword",
+        "keyword": "カットイン",
+        "keywordKo": "컷인",
+        "textJa": "【カットイン】AP＋2000"
+      }
+    ],
+    "imageId": "1a29c29ecea1e2",
+    "restrictedCount": 3,
+    "sameId": "0388",
+    "traitsJa": [
+      "黒ずくめの組織"
+    ],
+    "ap": 1000,
+    "lp": 1
   }
 ]
