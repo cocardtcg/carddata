@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-26-01",
+  "version": "2026-12-26-02",
   "files": {
     "announcements.json": "61d6e746",
     "announcements/beomgye-workshop-261225.jpg": "ea674aea",
@@ -43,7 +43,7 @@
     "translations/CT-D01.json": "1acec9b9",
     "translations/CT-D02.json": "a4006f7d",
     "translations/CT-D03.json": "d3a11b49",
-    "translations/CT-D04.json": "ec2de6a6",
+    "translations/CT-D04.json": "8c953597",
     "translations/CT-D05.json": "40bccae4",
     "translations/CT-D06.json": "e8d80d5a",
     "translations/CT-D07.json": "69eca10c",
@@ -51,9 +51,9 @@
     "translations/CT-D09.json": "2e1f58f5",
     "translations/CT-D10.json": "e5b23425",
     "translations/CT-D11.json": "ce1d40e7",
-    "translations/CT-P01.json": "5ea38298",
+    "translations/CT-P01.json": "cf096f93",
     "translations/CT-P02.json": "e23e0f18",
-    "translations/CT-P03.json": "596f42e4",
+    "translations/CT-P03.json": "24b85437",
     "translations/CT-P04.json": "fdd169bd",
     "translations/CT-P05.json": "dcdaadc9",
     "translations/CT-P06.json": "045bf8cf",
